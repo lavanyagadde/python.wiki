@@ -20,7 +20,7 @@
                     Example: 3/3, Result is 1.0
       * Input() function is used to get input from the user.
 
-**2. Inputting the input the string as the list of characters from the console, Deleting at least two characters, reversing the resultant string, and printing it.**
+**2. Implemented the input the string as the list of characters from the console, Deleting at least two characters, reversing the resultant string, and printing it.**
 
 Code:
 
@@ -53,8 +53,7 @@ Output:
 
 **Conclusion:**
 
-Learned about the basics of python which covered different operations(Boolean, Arithmetic etc.,), Range, Loops(break, continue, and else), statements(while, for, if), and implement them.
-
+Learned about the basics of python, which covered different operations(Boolean, Arithmetic, etc.,), Range, Loops(break, continue, and else), statements(while, for, if), and implemented them.
 
 
 
