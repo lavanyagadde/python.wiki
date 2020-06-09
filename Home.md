@@ -21,8 +21,36 @@
       * Input() function is used to get input from the user.
 
 **2. Inputting the input the string as the list of characters from the console, Deleting at least two characters, reversing the resultant string, and printing it.**
+
 Code:
-https://github.com/lavanyagadde/python/blob/master/ICP1/Document/string%20Reverse.png
+
+![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/string%20Reverse.png)
+
+Output:
+
+![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/string%20reverse%20output.png)
+
+**Arithmetic Operations:**
+Performed Addition, Subtraction, Multiplication, Division, and Squaring on any two given numbers.
+
+Code:
+
+![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/Arthmetics.png)
+
+Output:
+
+![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/Arthmetics%20Output.png)
+
+**3.The program that accepts a sentence and replaces each occurrence of ‘python’ with ‘pythons’ without using regex:**
+
+Code:
+
+![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/Replace.png)
+
+Output:
+
+![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/Replace%20output.png)
+
 
 
 
