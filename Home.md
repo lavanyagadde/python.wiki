@@ -22,6 +22,7 @@
 
 **2. Inputting the input the string as the list of characters from the console, Deleting at least two characters, reversing the resultant string, and printing it.**
 Code:
+https://github.com/lavanyagadde/python/blob/master/ICP1/Document/string%20Reverse.png
 
 
 
