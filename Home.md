@@ -51,6 +51,10 @@ Output:
 
 ![](https://github.com/lavanyagadde/python/blob/master/ICP1/Document/Replace%20output.png)
 
+**Conclusion:**
+
+Learned about the basics of python which covered different operations(Boolean, Arithmetic etc.,), Range, Loops(break, continue, and else), statements(while, for, if), and implement them.
+
 
 
 
