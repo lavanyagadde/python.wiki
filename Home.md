@@ -4,6 +4,8 @@
 
 **Class ID: 12**
 
+**Video Link:** https://www.youtube.com/watch?v=K2C5Nxm3-7A
+
 **1. Difference between Python 2 and Python 3**
    
      Python 2.X : 
