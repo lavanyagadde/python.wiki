@@ -22,13 +22,15 @@ Output:
 
 **3. program to find the word count in a file for each line and then print the output. Finally, store the output back to the file.**
 
-Sample input in '.txt':
+I gave "sampletext.txt" as an input file for the "wordcount.py" program and the result of word count is stored in the "output1.txt" file.
+
+input as 'sampletext.txt':
 ![](https://github.com/lavanyagadde/python/blob/master/ICP2/Document/sample%20text.png)
 
 Code:
 ![](https://github.com/lavanyagadde/python/blob/master/ICP2/Document/wordcount.png)
 
-Output in '.txt':
+Output in 'output1.txt':
 ![](https://github.com/lavanyagadde/python/blob/master/ICP2/Document/word%20count%20output.png)
 
 **Conclusion:**
