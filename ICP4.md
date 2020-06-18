@@ -15,7 +15,7 @@ Yes, We should keep this feature as the correlation is significant.
 2. Implementing Naïve Bayes method using scikit-learn library.
 
 Source Code:
-![](https://github.com/lavanyagadde/python/blob/master/ICP4/Document/naive%20byers.png)
+![](https://github.com/lavanyagadde/python/blob/master/ICP4/Document/Naive%20bayes.png)
 Output:
 ![](https://github.com/lavanyagadde/python/blob/master/ICP4/Document/naive%20byers%20output.png)
 
