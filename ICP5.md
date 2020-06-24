@@ -4,6 +4,8 @@
 
 **Class ID: 12**
 
+**video link**: https://youtu.be/1gBrCetaDP0
+
 **1.Outliers**: Deleting all the outlier data for the GarageArea field. scatter is plotted between GarageArea and SalesPrice field to see the anomalies and using Z-score method outliers are removed and scatter plot is plotted after removing outliers.
 
 Source Code:
