@@ -45,29 +45,28 @@ Output:
 
 ![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img9.png)
 
-4) Applied PCA on the dataset.
+4) Applied PCA on the dataset(before scaling and after scaling).
 
 Source Code:
 ![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img10.png)
-Output:
-
-![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img11.png)
 
 Bonus points 1: Applied K-means algorithm on the PCA result.
 
 Source Code:
-![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img12.png)
+![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img11.png)
 Output:
 
-![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img13.png)
+![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img12.png)
 
 2. Visualized the clustering of the first bonus question using a Scatter plot.
 
 Source Code:
 
-![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img14.png)
+![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img13.png)
 Output:
 
+scatter plot for PCA+KMEANS
+![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img14.png)
+scatter plot for SCALING+PCA+KMEANS
 ![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img15.png)
-![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img16.png)
 
