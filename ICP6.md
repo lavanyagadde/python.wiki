@@ -4,7 +4,7 @@
 
 **Class ID: 12**
 
-**Video Link:**
+**Video Link:** https://youtu.be/2enC1C8EvU4
 
 1a) Applied K means clustering for the given dataset. checked whether null values present or not and if any null values are there, they are removed by the mean.
 
