@@ -69,5 +69,5 @@ Source Code:
 Output:
 
 ![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img15.png)
-
+![](https://github.com/lavanyagadde/python/blob/master/ICP6/Document/img16.png)
 
