@@ -4,7 +4,7 @@
 
 **Class ID: 12**
 
-**Video Link:**
+**Video Link:** https://youtu.be/Pd2-gokHtr8
 
 1. Added more Dense layers to the existing code and calculated accuracy.
 
