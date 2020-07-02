@@ -39,10 +39,14 @@ Source Code:
 Output:
 
 ![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+
 3. Normalized the data before feeding the data to the model and calculated accuracy.
 
 Source Code:
 
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+
 Output:
 
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
 Observations: After scaling, accuracy improved.
