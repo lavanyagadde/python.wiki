@@ -16,17 +16,17 @@ Before adding dense layers:
 
 After adding dense layers:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img3.png)
 
 Output:
 
 Before adding dense layers:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img2.png)
 
 After adding dense layers:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img4.png)
 
 Observations: added two dense layers and can see that accuracy is increasing for a given dataset. At some point, as more dense layers are added, accuracy is decreasing for the provided data.
 
@@ -34,19 +34,21 @@ Observations: added two dense layers and can see that accuracy is increasing for
 
 Source Code:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img5.png)
 
 Output:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img6.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img7.png)
 
 3. Normalized the data before feeding the data to the model and calculated accuracy.
 
 Source Code:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img8.png)
 
 Output:
 
-![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img1.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP1/Document/img9.png)
+
 Observations: After scaling, accuracy improved.
