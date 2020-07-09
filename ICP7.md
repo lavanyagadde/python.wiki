@@ -4,7 +4,7 @@
 
 **Class ID: 12**
 
-**Video Link: ** https://youtu.be/zJrgPyjkGUY
+**Video Link:** https://youtu.be/zJrgPyjkGUY
 
 1. Changed the classifier in the given code to SVM, changed the tfidf vectorizer to use bigram, Set argument stop_words='english' and accuracy are calculated respectively.
 
