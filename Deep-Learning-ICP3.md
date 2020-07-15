@@ -25,6 +25,9 @@ Source Code:
 
 Output:
 
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img3.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img4.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img5.png)
 
 2. Add embedding layer to the model and also
   
@@ -34,7 +37,14 @@ Bonus Question 2: Predicted over one sample of data and check what will be the p
 
 Source Code:
 
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img6.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img7.png)
+
 Output:
+
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img8.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img9.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img10.png)
 
 Observation: observed accuracy decrease and loss also decreased after adding the embedding layer.
 
@@ -46,7 +56,14 @@ Bonus Question 2: Predicted over one sample of data and check what will be the p
 
 Source Code:
 
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img11.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img12.png)
+
 Output:
+
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img13.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img14.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP3/Document/img15.png)
 
 
 
