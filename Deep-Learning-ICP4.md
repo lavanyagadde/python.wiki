@@ -46,30 +46,42 @@
 
    •Fully connected output layer with 10 units and a Softmax activation function
 
-Source Code: 
+Given Source Code:
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img1.png)
 
-Output:
+Accuracy for given source code:
+
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img2.png)
+
+Task1 code and output
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img3.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img4.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img5.png)
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img6.png)
+
+Accuracy after changes made:
+
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img7.png)
 
 Observations: It is observed that performance decreased after applying given changes.
 
 2.predicted the first 4 images of the test data. Then, printed the actual label for those 4 images and observed the model predicted correctly.
 
-Source Code:
-
-Output:
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img8.png)
 
 3. Visualized Loss and Accuracy using the history object.
 
-Source Code:
-
-Output:
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img9.png)
 
 Bonus Question:
 Program question 2 using the saved model (.h5 model)
 
-Source Code:
+Given Source Code:
 
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img10.png)
 
-Output:
+Task1:
+
+![](https://github.com/lavanyagadde/python/blob/master/Deep%20Learning/ICP4/Documents/img11.png)
 
 
