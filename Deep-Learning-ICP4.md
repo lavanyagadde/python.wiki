@@ -4,7 +4,7 @@
 
 **Class ID: 12**
 
-**Video Link:**
+**Video Link:** https://youtu.be/rHIZmk71kcI
 
 1. Followed the instruction below:
 
