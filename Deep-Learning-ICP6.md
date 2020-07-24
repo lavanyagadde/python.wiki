@@ -1,4 +1,4 @@
-**Deep Learning ICP4**
+**Deep Learning ICP6**
 
 **Name: Lavanya Gadde**
 
